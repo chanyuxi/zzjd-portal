@@ -1,0 +1,21 @@
+@theme inline {
+  --color-primary-foreground: var(--color-surface);
+  --color-accent: var(--color-primary-light);
+  --color-accent-foreground: var(--color-brand-dark);
+  --color-ring: var(--color-primary);
+  --color-input: var(--color-control-border);
+  --color-destructive: var(--color-error);
+}
+
+@theme {
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@layer base {
+  :root {
+    --red: var(--color-primary);
+    --navy: var(--color-brand-dark);
+    --muted: var(--color-secondary-foreground);
+    --speed: 180ms var(--ease-standard);
+  }
+}

@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T14:15:22Z",
+  "title": "Design System: ZZJD Portal",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Sign red",
+        "canonical": "#be3429",
+        "tonalRamp": [
+          "#1c0201",
+          "#460b07",
+          "#781b14",
+          "#af2c22",
+          "#cd6153",
+          "#e19488",
+          "#f0c1b9",
+          "#fbeae7"
+        ]
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Red hover",
+        "canonical": "#9d291f",
+        "tonalRamp": [
+          "#1a0402",
+          "#42110c",
+          "#72241c",
+          "#a7382d",
+          "#c5675a",
+          "#da978c",
+          "#ecc3bc",
+          "#f9ebe8"
+        ]
+      },
+      "primary-light": {
+        "role": "primary",
+        "displayName": "Red tint",
+        "canonical": "#f8edea",
+        "tonalRamp": [
+          "#0d0b0a",
+          "#272322",
+          "#47413f",
+          "#6a615e",
+          "#8c8482",
+          "#afa9a8",
+          "#d0cdcc",
+          "#efeeee"
+        ]
+      },
+      "brand-dark": {
+        "role": "neutral",
+        "displayName": "Deep navy",
+        "canonical": "#111e32",
+        "tonalRamp": [
+          "#080b10",
+          "#1e242f",
+          "#384353",
+          "#55647b",
+          "#7a879b",
+          "#a2acba",
+          "#c8ced7",
+          "#edeff1"
+        ]
+      },
+      "background": {
+        "role": "neutral",
+        "displayName": "Warm white",
+        "canonical": "#faf9f6",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242423",
+          "#434241",
+          "#646361",
+          "#878684",
+          "#ababa9",
+          "#cececd",
+          "#eeeeee"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#424242",
+          "#636363",
+          "#868686",
+          "#ababab",
+          "#cecece",
+          "#eeeeee"
+        ]
+      },
+      "surface-muted": {
+        "role": "neutral",
+        "displayName": "Cool gray",
+        "canonical": "#f1f2f4",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242425",
+          "#424243",
+          "#626365",
+          "#858687",
+          "#aaabac",
+          "#cdcece",
+          "#eeeeef"
+        ]
+      },
+      "secondary-foreground": {
+        "role": "neutral",
+        "displayName": "Slate",
+        "canonical": "#526071",
+        "tonalRamp": [
+          "#080b0f",
+          "#1f252c",
+          "#3a434f",
+          "#576575",
+          "#7c8796",
+          "#a3acb6",
+          "#c9ced4",
+          "#edeff1"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Divider",
+        "canonical": "#e4e7eb",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#232426",
+          "#414245",
+          "#616367",
+          "#848689",
+          "#a9abad",
+          "#cdcecf",
+          "#eeeeef"
+        ]
+      },
+      "error": {
+        "role": "error",
+        "displayName": "Error red",
+        "canonical": "#b42318",
+        "tonalRamp": [
+          "#1c0201",
+          "#460a06",
+          "#7a1910",
+          "#b1281d",
+          "#ce5f50",
+          "#e29386",
+          "#f1c1b8",
+          "#fbeae7"
+        ]
+      },
+      "secondary-outline": {
+        "role": "neutral",
+        "displayName": "Secondary button outline",
+        "canonical": "#9da3ab",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#222427",
+          "#3f4348",
+          "#5e646b",
+          "#82878d",
+          "#a8abaf",
+          "#ccced0",
+          "#eeeeef"
+        ]
+      },
+      "select-outline": {
+        "role": "neutral",
+        "displayName": "Topic selector outline",
+        "canonical": "#939ca9",
+        "tonalRamp": [
+          "#090b0e",
+          "#212429",
+          "#3d434b",
+          "#5c646f",
+          "#808791",
+          "#a6abb2",
+          "#cbced2",
+          "#edeef0"
+        ]
+      },
+      "footer-copy": {
+        "role": "neutral",
+        "displayName": "Footer links",
+        "canonical": "#bdc7d5",
+        "tonalRamp": [
+          "#090b0e",
+          "#21242a",
+          "#3d434b",
+          "#5b6470",
+          "#7f8791",
+          "#a6abb3",
+          "#cbced2",
+          "#edeef0"
+        ]
+      },
+      "process-copy": {
+        "role": "neutral",
+        "displayName": "Process copy",
+        "canonical": "#d0d8e3",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#212428",
+          "#3e4349",
+          "#5d646d",
+          "#81878f",
+          "#a7abb1",
+          "#cbced1",
+          "#eeeef0"
+        ]
+      },
+      "principles-copy": {
+        "role": "neutral",
+        "displayName": "Principles copy",
+        "canonical": "#c7cfdb",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#212429",
+          "#3e434a",
+          "#5d646e",
+          "#81878f",
+          "#a7abb1",
+          "#cbced2",
+          "#eeeef0"
+        ]
+      },
+      "callout-surface": {
+        "role": "neutral",
+        "displayName": "Consultation surface",
+        "canonical": "#f4efeb",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#252422",
+          "#45423f",
+          "#66625f",
+          "#898582",
+          "#adaaa8",
+          "#cfcdcc",
+          "#efeeee"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline"
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Service names"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Chinese paragraphs"
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Actions"
+      },
+      "display-tablet": {
+        "displayName": "Display-Tablet",
+        "purpose": "Tablet hero"
+      },
+      "display-phone": {
+        "displayName": "Display-Phone",
+        "purpose": "Phone hero"
+      },
+      "display-narrow": {
+        "displayName": "Display-Narrow",
+        "purpose": "Hero below 360px"
+      },
+      "page-title": {
+        "displayName": "Page-Title",
+        "purpose": "Interior page headings"
+      },
+      "process-heading": {
+        "displayName": "Process-Heading",
+        "purpose": "Process introduction"
+      },
+      "process-compact": {
+        "displayName": "Process-Compact",
+        "purpose": "Mobile process introduction"
+      },
+      "callout-heading": {
+        "displayName": "Callout-Heading",
+        "purpose": "Consultation heading"
+      },
+      "reading-heading": {
+        "displayName": "Reading-Heading",
+        "purpose": "Article section heading"
+      },
+      "contact-name": {
+        "displayName": "Contact-Name",
+        "purpose": "Desktop contact name"
+      },
+      "phone-tablet": {
+        "displayName": "Phone-Tablet",
+        "purpose": "Contact phone on tablets"
+      },
+      "phone-mobile": {
+        "displayName": "Phone-Mobile",
+        "purpose": "Contact phone on small screens"
+      },
+      "service-compact": {
+        "displayName": "Service-Compact",
+        "purpose": "Service row below 1121px"
+      },
+      "question": {
+        "displayName": "Question",
+        "purpose": "FAQ question"
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Article dates, footer links, breadcrumbs"
+      },
+      "caption-compact": {
+        "displayName": "Caption-Compact",
+        "purpose": "Mobile dates and breadcrumbs"
+      },
+      "location-compact": {
+        "displayName": "Location-Compact",
+        "purpose": "Mobile footer location"
+      },
+      "brand-compact": {
+        "displayName": "Brand-Compact",
+        "purpose": "Mobile English wordmark"
+      }
+    },
+    "shadows": [
+      {
+        "name": "dropdown",
+        "value": "0 12px 32px #14203314",
+        "purpose": "Desktop navigation"
+      },
+      {
+        "name": "mobile-menu",
+        "value": "0 12px 16px #1420330a",
+        "purpose": "Mobile menu"
+      }
+    ],
+    "motion": [
+      {
+        "name": "standard",
+        "value": "180ms cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "Controls and links"
+      },
+      {
+        "name": "photo-in",
+        "value": "420ms cubic-bezier(.2,.7,.2,1)",
+        "purpose": "Manual gallery change"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Consultation",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main advisor action.",
+      "html": "<button type=\"button\" class=\"ds-button-primary\">咨询专业顾问</button>",
+      "css": ".ds-button-primary{font-family:\"Noto Sans SC\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-weight:600;font-size:15px;min-height:52px;padding:0 24px;border-radius:4px;background:#be3429;color:#fff;border:1px solid transparent}.ds-button-primary:hover{background:#9d291f} .ds-button-primary:focus-visible{outline:2px solid #be3429;outline-offset:4px}.ds-button-primary:active{transform:scale(.98)}"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Alternate route from the 404 page.",
+      "html": "<button type=\"button\" class=\"ds-button-secondary\">企业服务</button>",
+      "css": ".ds-button-secondary{font-family:\"Noto Sans SC\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-weight:600;font-size:15px;min-height:52px;padding:0 24px;border-radius:4px;background:#faf9f6;color:#111e32;border:1px solid #9da3ab}.ds-button-secondary:hover{background:white;border-color:#111e32} .ds-button-secondary:focus-visible{outline:2px solid #be3429;outline-offset:4px}.ds-button-secondary:active{transform:scale(.98)}"
+    },
+    {
+      "name": "Active navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Active desktop section.",
+      "html": "<a class=\"ds-navigation\" href=\"/services\" aria-current=\"page\">企业服务</a>",
+      "css": ".ds-navigation{font-family:\"Noto Sans SC\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif;box-sizing:border-box;background:white;display:inline-flex;align-items:center;height:76px;border-bottom:2px solid currentColor;color:#be3429;text-decoration:none;font-size:15px;font-weight:600}.ds-navigation:hover{color:#be3429} .ds-navigation:focus-visible{outline:2px solid #be3429;outline-offset:4px}.ds-navigation:active{transform:scale(.98)}"
+    },
+    {
+      "name": "Service row",
+      "kind": "custom",
+      "refersTo": "service-link",
+      "description": "One link per business area.",
+      "html": "<a class=\"ds-service-link\" href=\"/services/licensing\">资质代办<svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M7 17 17 7M7 7h10v10\"/></svg></a>",
+      "css": ".ds-service-link{font-family:\"Noto Sans SC\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif;display:flex;align-items:center;justify-content:space-between;padding:26px 0;border-block:1px solid #e4e7eb;text-decoration:none;color:#111e32;font-size:21px;font-weight:600}.ds-service-link:is(:hover,:focus-visible){color:#be3429} .ds-service-link:focus-visible{outline:2px solid #be3429;outline-offset:4px}.ds-service-link:active{transform:scale(.98)}"
+    },
+    {
+      "name": "Inquiry topic",
+      "kind": "input",
+      "refersTo": "topic-select",
+      "description": "Choose a topic for the consultation checklist.",
+      "html": "<select class=\"ds-topic-select\" aria-label=\"咨询方向\"><option>暂未确定</option><option>工商服务</option><option>企业顾问</option></select>",
+      "css": ".ds-topic-select{font-family:\"Noto Sans SC\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif;font-size:16px;background:white;color:#111e32;padding:0 12px;width:100%;min-height:48px;cursor:pointer;border:1px solid #939ca9;border-radius:4px}.ds-topic-select:hover{border-color:#111e32} .ds-topic-select:focus-visible{outline:2px solid #be3429;outline-offset:4px}.ds-topic-select:active{transform:scale(.98)}"
+    },
+    {
+      "name": "FAQ",
+      "kind": "custom",
+      "refersTo": "question",
+      "description": "Native disclosure with a written answer.",
+      "html": "<details class=\"ds-disclosure\"><summary class=\"ds-question\">公司注册需要哪些材料？</summary><p>先整理拟用名称、经营范围、住所使用情况和股东信息，再按企业类型和登记地核对材料清单。初次沟通无需发送证件照片。</p></details>",
+      "css": ".ds-disclosure{font-family:\"Noto Sans SC\",\"PingFang SC\",\"Microsoft YaHei\",sans-serif;border-block:1px solid #e4e7eb;color:#526071;line-height:1.8}.ds-question{display:flex;align-items:center;justify-content:space-between;cursor:pointer;padding:22px 0;color:#111e32;font-size:18px;font-weight:600}.ds-question::after{content:\"+\";color:#be3429}.ds-disclosure[open] .ds-question::after{content:\"−\"}.ds-question:hover,.ds-disclosure[open] .ds-question{color:#be3429} .ds-question:focus-visible{outline:2px solid #be3429;outline-offset:4px}.ds-question:active{transform:scale(.98)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Guangzhou storefront",
+    "overview": "The sign supplies the red accent, dark structure and white lettering. The website carries that identity into a quieter setting with a short Chinese headline, an office photograph and enough space to compare services.\n\nUse the existing palette across every route. The work of distinguishing sections falls to type, alignment, spacing and the alternation of light and dark surfaces.",
+    "keyCharacteristics": [
+      "Chinese serif headlines paired with sans-serif reading text.",
+      "One prominent consultation action in the header.",
+      "Open rows with fine dividers for services, guides and questions.",
+      "A manual office gallery and a separate view of the actual storefront sign."
+    ],
+    "rules": [],
+    "dos": [
+      "Do preserve the existing red, navy and warm white palette.",
+      "Do check Chinese line breaks on narrow phones and keep touch controls at least 44px where possible.",
+      "Do describe illustrative office photographs as examples."
+    ],
+    "donts": [
+      "Don't show temporary storefront promotions or relocation banners.",
+      "Don't turn each service or guide into a separate raised card.",
+      "Don't add autoplay, unsolicited dialogs or unsupported credibility claims."
+    ]
+  }
+}

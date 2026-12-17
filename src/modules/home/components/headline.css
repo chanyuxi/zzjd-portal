@@ -1,0 +1,25 @@
+@keyframes hero-blink {
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-caret::after {
+    content: '';
+    display: inline-block;
+    width: 0.045em;
+    height: 0.84em;
+    margin-left: 0.04em;
+    vertical-align: -0.05em;
+    background: currentColor;
+  }
+
+  .hero-caret.hero-intro:empty::after {
+    animation: hero-blink 260ms step-end 2 forwards;
+  }
+
+  .hero-caret:not(:empty, [data-typing])::after {
+    animation: hero-blink 800ms step-end 3 forwards;
+  }
+}

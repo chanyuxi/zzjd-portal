@@ -1,0 +1,5 @@
+@layer components {
+  .text-link {
+    @apply inline-flex min-h-11 items-center gap-2 text-[15px] font-semibold text-primary interactive:underline;
+  }
+}

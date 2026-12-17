@@ -1,0 +1,28 @@
+@utility figures {
+  font-family: var(--font-latin);
+  font-variant-numeric: tabular-nums;
+}
+
+@layer base {
+  time,
+  a[href^='tel:'],
+  a[href^='mailto:'] {
+    @apply figures;
+  }
+
+  :lang(en) {
+    font-family: var(--font-latin);
+  }
+}
+
+@layer components {
+  .reading h2 {
+    @apply font-sans text-(length:--title-small) leading-normal font-semibold;
+  }
+  .reading p {
+    @apply mt-4 max-w-2xl leading-loose;
+  }
+  .reading p + h2 {
+    @apply mt-11;
+  }
+}

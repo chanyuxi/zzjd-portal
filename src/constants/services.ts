@@ -1,0 +1,83 @@
+import { BriefcaseBusiness, Building2, Calculator, ChartNoAxesCombined, FileCheck2, MapPin } from 'lucide-react'
+
+export const services = [
+  {
+    answer: '先整理拟用名称、经营范围、住所使用情况和股东信息，再按企业类型和登记地核对材料清单。初次沟通无需发送证件照片。',
+    audience: '准备注册、变更登记或注销的企业。',
+    icon: Building2,
+    name: '工商服务',
+    preparation: '拟登记地区、经营内容、股东人数及出资安排。变更或注销时，先说明企业现状和拟办理事项。',
+    question: '公司注册需要哪些材料？',
+    scope: '梳理登记事项，核对申请信息，协助准备并跟进登记材料。涉及行业许可的事项需另行确认。',
+    slug: 'business-registration',
+    summary: '公司起名、企业注册、工商变更与注销。',
+  },
+  {
+    answer: '先和原服务方确认账务处理到哪个月、还有哪些事项未完成，再列出交接清单，明确每项工作的交接日期和负责人。',
+    audience: '刚开业、准备移交账务或梳理财务流程的企业。',
+    icon: Calculator,
+    name: '财税服务',
+    preparation: '企业所处阶段、主要业务类型、大致单据量、现有账务处理方式和希望交接的月份。',
+    question: '更换财税服务时，怎样安排交接？',
+    scope: '梳理单据归集、账务交接和申报安排。代理记账等业务需先核实承接主体和相关资质。',
+    slug: 'accounting-tax',
+    summary: '代理记账咨询、账务整理与纳税申报。',
+  },
+  {
+    answer: '日常财税服务侧重持续的账务与申报工作。税务顾问聚焦具体交易或专项问题，例如新业务中需要核实的涉税环节。',
+    audience: '计划开展新业务或调整交易安排的企业。',
+    icon: ChartNoAxesCombined,
+    name: '税务顾问',
+    preparation: '业务发生地区、交易类型、业务时间和需要了解的问题。初次咨询请使用匿名概述。',
+    question: '税务顾问与日常财税服务有什么区别？',
+    scope: '围绕具体业务梳理涉税环节、识别待核实的问题，评估不同安排的影响。咨询不包含税务机关的认定或审批。',
+    slug: 'tax-advisory',
+    summary: '专项税务咨询、合规梳理与风险评估。',
+  },
+  {
+    answer: '可以先举一个反复遇到的例子，说明事情由谁发起、经过哪些岗位、通常在哪里停滞，再一起梳理原因。',
+    audience: '业务规模变化或需要理清岗位分工的企业。',
+    icon: BriefcaseBusiness,
+    name: '企业顾问',
+    preparation: '目前的业务阶段、参与岗位、遇到困难的环节，以及希望通过咨询实现的目标。',
+    question: '还不清楚问题出在哪里，可以咨询吗？',
+    scope: '梳理经营目标、工作流程与职责分配，提出可执行的改进建议。具体经营决策由企业作出。',
+    slug: 'consulting',
+    summary: '经营管理咨询、业务梳理与流程优化。',
+  },
+  {
+    answer: '先说明具体经营活动、服务对象和实际经营地点。核对事项名称及受理部门后，再根据相应清单准备申请。',
+    audience: '新增经营项目、变更或续办许可的企业。',
+    icon: FileCheck2,
+    name: '资质代办',
+    preparation: '拟开展的具体业务、经营地点、人员与场地情况，以及现有许可类别和到期月份。',
+    question: '还没确定许可名称，如何开始准备？',
+    scope: '按办理地区和经营项目核对申请条件，协助整理材料并跟进受理进度。许可结果由主管部门决定。',
+    slug: 'licensing',
+    summary: '行业许可咨询、材料准备与申请协助。',
+  },
+  {
+    answer: '可以先了解场所用途、可提供的住所使用证明和租赁期限，再结合具体经营项目向登记地相关部门核实。',
+    audience: '正在选址、续租或搬迁的企业。',
+    icon: MapPin,
+    name: '注册地址服务',
+    preparation: '拟登记的区县、经营项目、场所用途、使用方式和预计迁入时间。',
+    question: '签租约前，如何确认地址是否合适？',
+    scope: '结合经营项目和登记地区，梳理住所使用安排与证明材料。地址能否用于登记需按当地具体要求核实。',
+    slug: 'registered-address',
+    summary: '选址咨询、住所材料核对与地址变更。',
+  },
+] as const
+
+export const otherTopics = [
+  { name: '知识产权', slug: 'intellectual-property' },
+  { name: '法律咨询', slug: 'legal' },
+  { name: '政府补贴', slug: 'subsidies' },
+  { name: '品牌设计', slug: 'branding' },
+  { name: '网站搭建', slug: 'website' },
+  { name: '协助备案', slug: 'filing' },
+  { name: '互联网推广', slug: 'promotion' },
+  { name: '企业微信', slug: 'wecom' },
+]
+
+export type Service = typeof services[number]

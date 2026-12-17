@@ -1,0 +1,99 @@
+@keyframes home-step {
+  from {
+    opacity: 0.65;
+    transform: translateX(-5px);
+  }
+}
+
+@keyframes home-connector {
+  from {
+    clip-path: var(--line-start, inset(0 100% 0 0));
+  }
+  55% {
+    clip-path: inset(0);
+  }
+  to {
+    clip-path: var(--line-end, inset(0 0 0 100%));
+  }
+}
+
+@keyframes home-skyline {
+  from {
+    clip-path: inset(0 50%);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .home-service::before {
+    content: '';
+    position: absolute;
+    inset: -1px 0 auto;
+    height: 2px;
+    background: var(--color-primary);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 160ms ease-out;
+  }
+
+  .home-service:is(:hover, :focus-visible, :active)::before {
+    transform: scaleX(1);
+    transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  ol[data-home-motion='play'] > li {
+    position: relative;
+    --step-delay: 0ms;
+  }
+
+  ol[data-home-motion='play'] > li:nth-child(2) {
+    --step-delay: 150ms;
+  }
+
+  ol[data-home-motion='play'] > li:nth-child(3) {
+    --step-delay: 300ms;
+  }
+
+  ol[data-home-motion='play'] > li:nth-child(4) {
+    --step-delay: 450ms;
+  }
+
+  ol[data-home-motion='play'] > li > div > span {
+    animation: home-step 320ms ease-out var(--step-delay) backwards;
+  }
+
+  ol[data-home-motion='play'] > li:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    inset: 0.9375rem 1.25rem auto 2.75rem;
+    height: 1px;
+    background: rgb(255 255 255 / 65%);
+    animation: home-connector 340ms ease-in-out var(--step-delay) both;
+  }
+
+  @media (40rem <= width < 64rem) {
+    ol[data-home-motion='play'] > li:nth-child(2)::after {
+      content: none;
+    }
+  }
+
+  @media (width < 40rem) {
+    ol[data-home-motion='play'] > li:not(:last-child)::after {
+      --line-start: inset(0 0 100%);
+      --line-end: inset(100% 0 0);
+      inset: 2.25rem auto -1.75rem 0.875rem;
+      height: auto;
+      width: 1px;
+    }
+  }
+
+  .home-skyline[data-home-motion='ready'] img {
+    visibility: hidden;
+  }
+
+  .home-skyline[data-home-motion='play'] img {
+    animation: home-skyline 800ms cubic-bezier(0.22, 0.75, 0.3, 1);
+  }
+}

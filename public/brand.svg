@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560">
+  <circle cx="280" cy="280" r="280" fill="#c0382f"/>
+  <circle cx="280" cy="280" r="258" fill="none" stroke="#fff" stroke-width="11"/>
+  <g id="wordmark" fill="#fff" transform="rotate(-1 280 280)">
+    <path d="M287 161c15-8-6-43-2-51s30 27 42 22 14-37 22-37 9 36 20 39 32-29 40-23-14 36-4 45 43-9 47-1-36 27-21 49h-18c-13-53-72-70-112-39z"/>
+    <path d="M312 175c28-24 77-10 88 29-43-25-68-6-88-29M173 202c49-64 110-24 138-10 14 7 29 8 50 10h-69c-34-15-56-16-83 0z"/>
+    <path fill-rule="evenodd" d="M76 218h88v44h-43v-13h28v-17H76zM93 237h17l-17 26H76zM77 269h87v41H77zm15 13v15h57v-15z"/>
+    <path d="M219 215h17l5 15h-17zM181 235h93v13l-66 47h72v15H181v-14l67-47h-67z"/>
+    <path fill-rule="evenodd" d="M291 218h46v56h-32v22l18-4-3-12h14l7 27h-14l-1-4-35 7zm14 12v10h18v-10zm0 22v10h18v-10zM344 218h39v80h-20v-14h7v-53h-12v79h-14z"/>
+    <path d="M394 218h57v13h-30l-10 16h21l-4-11h14l9 24h-55v-13l10-16h-12zM415 264h15v6h19v13h-19v12l22-2v13l-57 4v-13l20-1v-13h-19v-13h19zM456 228h13v62h-13zM475 217h15v93h-30v-14h15z"/>
+    <path d="M74 343h160v4H74zm252 0h164v4H326zM245 334h21v4l-16 15h14v4h-21v-4l17-15h-15zm24 0h21v4l-16 15h14v4h-21v-4l17-15h-15zm26 0h5v16q0 8-11 7v-4q6 1 6-4z"/>
+    <path fill-rule="evenodd" d="M304 334h8a11.5 11.5 0 0 1 0 23h-8zm5 4v15h3a7.5 7.5 0 0 0 0-15z"/>
+    <path d="M182 368h78l19 17-157 77 74-75zm103 0h66l26 29-123 62 60-59z"/>
+  </g>
+</svg>

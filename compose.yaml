@@ -1,0 +1,30 @@
+services:
+  web:
+    build:
+      context: .
+      args:
+        SITE_ORIGIN: "https://${DOMAIN:?Set DOMAIN in .env}"
+    restart: unless-stopped
+
+  caddy:
+    image: caddy:2-alpine
+    command:
+      - caddy
+      - reverse-proxy
+      - --from
+      - "${DOMAIN:?Set DOMAIN in .env}"
+      - --to
+      - web:80
+    depends_on:
+      - web
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - caddy_data:/data
+      - caddy_config:/config
+    restart: unless-stopped
+
+volumes:
+  caddy_data:
+  caddy_config:

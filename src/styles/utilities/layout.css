@@ -1,0 +1,13 @@
+@utility base-container {
+  @apply mx-auto w-full max-w-page px-5 sm:px-6 lg:px-10;
+}
+
+@utility section-spacing {
+  padding-block: clamp(64px, 7.5vw, 108px);
+}
+
+@utility detail-row {
+  display: grid;
+  grid-template-columns: 12rem minmax(0, 1fr) auto;
+  column-gap: 1.5rem;
+}

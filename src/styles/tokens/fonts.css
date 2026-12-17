@@ -1,0 +1,31 @@
+/* Local subsets. See public/fonts for the corresponding SIL OFL licenses. */
+@font-face {
+  font-family: 'ZZJD Sans';
+  src: url('/fonts/zzjd-sans.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ZZJD Display';
+  src: url('/fonts/zzjd-display.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Manrope;
+  src: url('/fonts/zzjd-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  unicode-range: U+0020-007E;
+}
+
+@theme {
+  --font-latin: Manrope, var(--font-sans);
+  --font-sans: 'ZZJD Sans', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-display: 'ZZJD Display', 'Noto Serif SC', 'Songti SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+}
